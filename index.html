@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Web Project</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+}
+.container{
+    padding:60px 20px;
+}
+h1{
+    font-size:40px;
+}
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#00ffcc;
+    font-size:16px;
+    cursor:pointer;
+}
+button:hover{
+    background:#00ccaa;
+}
+.card{
+    margin-top:30px;
+    padding:20px;
+    background:rgba(255,255,255,0.1);
+    border-radius:12px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>Dark Mini Project</h1>
+<p>Create by K Shakil Rana</p>
+
+<button onclick="showMessage()">Click Me</button>
+
+<div class="card" id="msg" style="display:none;">
+🚀 Your HTML project is working!
+</div>
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
